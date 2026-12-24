@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+# The one-line entry, exactly as judged.
 ENTRY = "It's 3 PM: my coffee is gone, my motivation filed for leave, please send a refill and a witness."
 
 
